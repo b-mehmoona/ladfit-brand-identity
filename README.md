@@ -25,7 +25,6 @@ LadFit is a visual identity for a women's fitness brand, designed to feel strong
 
 ## Logo Variations
 <p align="center">
-  <img src="Files/Logo%27s/LadFit%20Final%20Logo%20with%20Light%20background@2x.png" width="32%" alt="Logo on purple">
   <img src="Files/Logo%27s/LadFit%20Final%20with%20Colored%20background@2x.png" width="32%" alt="Logo on light background">
   <img src="Files/Logo%27s/LadFit%20Final%20Logo%20with%20Transparent%20Background@2x.png" width="32%" alt="Transparent logo">
 </p>
