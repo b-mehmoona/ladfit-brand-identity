@@ -20,4 +20,4 @@
 
 **Tools:** Adobe Illustrator, Figma
 
-© 2026 Mehmoona. All rights reserved.
+© 2026 Bibi Mehmoona. All rights reserved.
